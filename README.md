@@ -28,6 +28,7 @@
 
 | Project | What it does | Links |
 |---|---|---|
+| **PortIQ** | 3D digital twin of a container port. A deterministic simulator runs what-if scenarios, replays them in 3D next to the baseline, and a tool-using AI assistant explains the result with grounded figures. | [Code](https://github.com/zharmedia386/portiq) |
 | **TilepMoney** | Visual builder for stablecoin payment flows. Drag-and-drop or natural-language orchestration, Mantle bridging via Hyperlane, gas and slippage simulator. | [Code](https://github.com/TilepMony-Project) · [Live](https://tilepmoney.rakit.finance/) |
 | **CodeSweeper** | Self-hosted code-health scanner for JS/TS. Runs knip, jscpd, ast-grep and fallow to surface unused code, duplication and complexity, as a web app and an MCP server. | [Live](https://codesweeper.vercel.app) |
 | **GeoPulse** | Geospatial intelligence. Draw or search an area and get a risk score plus a streamed situational brief built from population, weather and LLM analysis. | [Live](https://geopulse-lime.vercel.app) |
